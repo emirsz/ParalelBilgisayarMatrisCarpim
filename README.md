@@ -124,9 +124,7 @@ Ana işlemci, büyük \(A\) matrisini eşit satır bloklarına böler.
 
 Her işlemci için düşen satır sayısı:
 
-\[
-local\_rows = \frac{N}{size}
-\]
+$local\_rows = \frac{N}{size}$
 
 formülü ile hesaplanır.
 
