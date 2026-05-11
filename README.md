@@ -34,7 +34,7 @@ Program:
 Kodun dağıtık hesaplama yapısı (`Scatter/Gather`) gereği, eşit yük dağılımı sağlanabilmesi için matris boyutu olan **N** değerinin, çalıştırılan işlemci/çekirdek sayısına (**P**) tam bölünmesi gerekir.
 
 \[
-N \bmod P = 0
+N mod P = 0
 \]
 
 Aksi durumda program, yük dengelemesi problemlerini (`segmentation fault` vb.) önlemek amacıyla güvenli şekilde `MPI_Abort` çağrısı ile sonlandırılır.
@@ -46,7 +46,7 @@ Aksi durumda program, yük dengelemesi problemlerini (`segmentation fault` vb.) 
 ## 1. Projeyi İndirme
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/emirsz/ParalelBilgisayarMatrisCarpim
 cd <proje-klasoru>
 ```
 
