@@ -15,7 +15,7 @@
 Bu proje, Message Passing Interface (MPI) kullanılarak C (düşük seviyeli) ve Python (yüksek seviyeli) dillerinde paralel dağıtık matris çarpımı işlemini gerçekleştirir.
 
 \[
-C = A \times B
+C = A * B
 \]
 
 Projenin temel amacı, karmaşık matematiksel işlemlerin farklı donanım mimarileri ve farklı programlama dilleri üzerindeki **Hızlanma (Speedup)** ve **Verimlilik (Efficiency)** metriklerini analiz etmektir.
